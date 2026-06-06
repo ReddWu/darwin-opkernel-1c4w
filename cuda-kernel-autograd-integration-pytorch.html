@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUDA Kernel Autograd Integration for PyTorch | OpKernel | OpKernel</title>
+<meta name="description" content="A code-generation assistant and test harness specifically for PyTorch custom C++/CUDA operators—generates boilerplate, dispatch stubs, and unit tests from ">
+<link rel="canonical" href="/">
+<meta property="og:title" content="CUDA Kernel Autograd Integration for PyTorch | OpKernel | OpKernel">
+<meta property="og:description" content="A code-generation assistant and test harness specifically for PyTorch custom C++/CUDA operators—generates boilerplate, dispatch stubs, and unit tests from ">
+<meta name="robots" content="index,follow">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0b0f17;color:#e8edf6;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:64px 24px}
+.hero{padding:80px 0 48px}
+.eyebrow{color:#6ee7ff;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+h1,.h1{font-size:48px;line-height:1.1;margin:16px 0;font-weight:800;background:linear-gradient(90deg,#6ee7ff,#c792ea);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sub{font-size:20px;color:#9fb0c8;max-width:620px}
+.cta{display:inline-block;margin-top:32px;background:#6ee7ff;color:#0b0f17;font-weight:700;padding:14px 28px;border-radius:10px;text-decoration:none}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:64px}
+.card{background:#121826;border:1px solid #1e2940;border-radius:14px;padding:24px}
+.card h3,.card .h3{color:#6ee7ff;margin-bottom:8px;font-size:18px}
+.links{margin-top:48px;display:flex;flex-wrap:wrap;gap:12px}
+.links a{color:#9fb0c8;font-size:14px;text-decoration:none;border:1px solid #1e2940;padding:6px 12px;border-radius:8px}
+footer{color:#5a6b86;font-size:13px;padding:48px 0 24px}
+</style>
+</head>
+<body><div class="wrap">
+  <header class="hero"><h1>Integrate Custom CUDA Kernels with PyTorch Autograd Correctly</h1><p class="sub">A CUDA kernel that produces wrong gradients is worse than no kernel at all—it corrupts your model silently and surfaces as mysterious loss divergence days into training. Correct autograd integration requires understanding saved-tensor hooks, version counters, in-place operation rules, and when to use setup_context versus the legacy Function API. OpKernel generates autograd formulas derived from your operation description, emitting either a native autograd formula registration or a clean torch.autograd.Function subclass with proper ctx usage. Every generated backward pass is paired with a gradcheck test so you can verify numerical correctness immediately. Ship CUDA kernels you can trust.</p>
+  <a class="cta" href="/">← OpKernel home</a></header>
+  <nav class="links">
+    <a href="/pytorch-custom-cpp-cuda-operator-generator.html">Generate PyTorch Custom C++ and CUDA Operators from Plain English</a>
+    <a href="/pytorch-dispatcher-boilerplate-automation.html">Stop Writing PyTorch Dispatcher Boilerplate by Hand</a>
+    <a href="/cuda-kernel-autograd-integration-pytorch.html">Integrate Custom CUDA Kernels with PyTorch Autograd Correctly</a>
+    <a href="/pytorch-custom-op-unit-testing.html">Automatically Generate Unit Tests for Your PyTorch Custom Ops</a>
+    <a href="/ml-engineer-pytorch-kernel-optimization.html">Let ML Engineers Write Custom PyTorch Kernels Without Becoming CUDA Experts</a>
+  </nav>
+</div></body>
+</html>

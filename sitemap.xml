@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/pytorch-custom-cpp-cuda-operator-generator.html</loc></url>
+  <url><loc>/pytorch-dispatcher-boilerplate-automation.html</loc></url>
+  <url><loc>/cuda-kernel-autograd-integration-pytorch.html</loc></url>
+  <url><loc>/pytorch-custom-op-unit-testing.html</loc></url>
+  <url><loc>/ml-engineer-pytorch-kernel-optimization.html</loc></url>
+</urlset>
